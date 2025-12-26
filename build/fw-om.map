@@ -1,0 +1,1672 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(exit.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o (exit)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(iob.o)
+                              build/obj/uart_io.c.o (__iob)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o)
+                              build/obj/calib.c.o (printf)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(puts.o)
+                              build/obj/current.c.o (puts)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3.o)
+                              build/obj/calib.c.o (__subsf3)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3.o) (__addsf3x)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(cmpsf2.o)
+                              build/obj/calib.c.o (__eqsf2)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3.o)
+                              build/obj/calib.c.o (__divsf3)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3x.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3.o) (__divsf3x)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixsfsi.o)
+                              build/obj/calib.c.o (__fixsfsi)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixunssfsi.o)
+                              build/obj/current.c.o (__fixunssfsi)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(floatsisf.o)
+                              build/obj/calib.c.o (__floatunsisf)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_cmp.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(cmpsf2.o) (__fp_cmp)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_inf.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o) (__fp_inf)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_nan.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o) (__fp_nan)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscA.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o) (__fp_pscA)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscB.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o) (__fp_pscB)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_round.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3.o) (__fp_round)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_split3.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o) (__fp_split3)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_zero.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o) (__fp_zero)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3.o)
+                              build/obj/calib.c.o (__mulsf3)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3x.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3.o) (__mulsf3x)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(sqrt.o)
+                              build/obj/current.c.o (sqrtf)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o) (vfprintf)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen_P.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o) (strnlen_P)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o) (strnlen)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fputc.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o) (fputc)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(ultoa_invert.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o) (__ultoa_invert)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_mpack.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(sqrt.o) (__fp_mpack)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_norm2.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(sqrt.o) (__fp_norm2)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+                              build/obj/filter.c.o (__udivmodhi4)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+                              build/obj/uart.c.o (__udivmodsi4)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(exit.o) (_exit)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+                              build/obj/i2c_commands.c.o (__tablejump2__)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+                              build/obj/adc.c.o (__do_copy_data)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+                              build/obj/adc.c.o (__do_clear_bss)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o) (__prologue_saves__)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o) (__epilogue_restores__)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+                              build/obj/filter.c.o (__adddi3_s8)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+                              build/obj/filter.c.o (__cmpdi2)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+                              build/obj/filter.c.o (__cmpdi2_s8)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eewr_block_xmega.o)
+                              build/obj/storage.c.o (eeprom_write_block)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eerd_block.o)
+                              build/obj/storage.c.o (eeprom_read_block)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(ccp_write.o)
+                              build/obj/main.c.o (ccp_write_io)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(abort.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eewr_block_xmega.o) (abort)
+/home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(memcpy.o)
+                              /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eerd_block.o) (memcpy)
+
+Discarded input sections
+
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ .text          0x0000000000000000        0x0 build/obj/adc.c.o
+ .data          0x0000000000000000        0x0 build/obj/adc.c.o
+ .bss           0x0000000000000000        0x0 build/obj/adc.c.o
+ .text.adc_trigger
+                0x0000000000000000        0xe build/obj/adc.c.o
+ .text          0x0000000000000000        0x0 build/obj/calib.c.o
+ .data          0x0000000000000000        0x0 build/obj/calib.c.o
+ .bss           0x0000000000000000        0x0 build/obj/calib.c.o
+ .text          0x0000000000000000        0x0 build/obj/current.c.o
+ .data          0x0000000000000000        0x0 build/obj/current.c.o
+ .bss           0x0000000000000000        0x0 build/obj/current.c.o
+ .text.current_get_max
+                0x0000000000000000        0xa build/obj/current.c.o
+ .text.current_get_min
+                0x0000000000000000        0xa build/obj/current.c.o
+ .text.current_get_pk_pk
+                0x0000000000000000        0xa build/obj/current.c.o
+ .text.current_get_avg
+                0x0000000000000000        0xa build/obj/current.c.o
+ .text          0x0000000000000000        0x0 build/obj/error_handler.c.o
+ .data          0x0000000000000000        0x0 build/obj/error_handler.c.o
+ .bss           0x0000000000000000        0x0 build/obj/error_handler.c.o
+ .text          0x0000000000000000        0x0 build/obj/evsys.c.o
+ .data          0x0000000000000000        0x0 build/obj/evsys.c.o
+ .bss           0x0000000000000000        0x0 build/obj/evsys.c.o
+ .text          0x0000000000000000        0x0 build/obj/filter.c.o
+ .data          0x0000000000000000        0x0 build/obj/filter.c.o
+ .bss           0x0000000000000000        0x0 build/obj/filter.c.o
+ .text          0x0000000000000000        0x0 build/obj/fuse.c.o
+ .data          0x0000000000000000        0x0 build/obj/fuse.c.o
+ .bss           0x0000000000000000        0x0 build/obj/fuse.c.o
+ .text.fuse_get_status
+                0x0000000000000000       0x20 build/obj/fuse.c.o
+ .debug_info    0x0000000000000000      0x10d build/obj/fuse.c.o
+ .debug_abbrev  0x0000000000000000       0x91 build/obj/fuse.c.o
+ .debug_aranges
+                0x0000000000000000       0x20 build/obj/fuse.c.o
+ .debug_rnglists
+                0x0000000000000000       0x13 build/obj/fuse.c.o
+ .debug_line    0x0000000000000000       0xca build/obj/fuse.c.o
+ .debug_str     0x0000000000000000      0x1a2 build/obj/fuse.c.o
+ .debug_line_str
+                0x0000000000000000       0xeb build/obj/fuse.c.o
+ .comment       0x0000000000000000       0x38 build/obj/fuse.c.o
+ .debug_frame   0x0000000000000000       0x24 build/obj/fuse.c.o
+ .text          0x0000000000000000        0x0 build/obj/gpio.c.o
+ .data          0x0000000000000000        0x0 build/obj/gpio.c.o
+ .bss           0x0000000000000000        0x0 build/obj/gpio.c.o
+ .text.gpio_toggle
+                0x0000000000000000       0x8c build/obj/gpio.c.o
+ .text          0x0000000000000000        0x0 build/obj/i2c.c.o
+ .data          0x0000000000000000        0x0 build/obj/i2c.c.o
+ .bss           0x0000000000000000        0x0 build/obj/i2c.c.o
+ .text          0x0000000000000000        0x0 build/obj/i2c_commands.c.o
+ .data          0x0000000000000000        0x0 build/obj/i2c_commands.c.o
+ .bss           0x0000000000000000        0x0 build/obj/i2c_commands.c.o
+ .text          0x0000000000000000        0x0 build/obj/main.c.o
+ .data          0x0000000000000000        0x0 build/obj/main.c.o
+ .bss           0x0000000000000000        0x0 build/obj/main.c.o
+ .text          0x0000000000000000        0x0 build/obj/relay.c.o
+ .data          0x0000000000000000        0x0 build/obj/relay.c.o
+ .bss           0x0000000000000000        0x0 build/obj/relay.c.o
+ .text          0x0000000000000000        0x0 build/obj/storage.c.o
+ .data          0x0000000000000000        0x0 build/obj/storage.c.o
+ .bss           0x0000000000000000        0x0 build/obj/storage.c.o
+ .text          0x0000000000000000        0x0 build/obj/switches.c.o
+ .data          0x0000000000000000        0x0 build/obj/switches.c.o
+ .bss           0x0000000000000000        0x0 build/obj/switches.c.o
+ .text          0x0000000000000000        0x0 build/obj/timer.c.o
+ .data          0x0000000000000000        0x0 build/obj/timer.c.o
+ .bss           0x0000000000000000        0x0 build/obj/timer.c.o
+ .text.timer_tcb0_stop
+                0x0000000000000000       0x1a build/obj/timer.c.o
+ .text          0x0000000000000000        0x0 build/obj/uart.c.o
+ .data          0x0000000000000000        0x0 build/obj/uart.c.o
+ .bss           0x0000000000000000        0x0 build/obj/uart.c.o
+ .text          0x0000000000000000        0x0 build/obj/uart_io.c.o
+ .data          0x0000000000000000        0x0 build/obj/uart_io.c.o
+ .bss           0x0000000000000000        0x0 build/obj/uart_io.c.o
+ .text          0x0000000000000000        0x0 build/obj/voltage_detector.c.o
+ .data          0x0000000000000000        0x0 build/obj/voltage_detector.c.o
+ .bss           0x0000000000000000        0x0 build/obj/voltage_detector.c.o
+ .text.voltage_detector_get
+                0x0000000000000000       0x52 build/obj/voltage_detector.c.o
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(exit.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(exit.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(exit.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(iob.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(iob.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(puts.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(puts.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(puts.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(cmpsf2.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(cmpsf2.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(cmpsf2.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3x.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3x.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3x.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixsfsi.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixsfsi.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixsfsi.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixunssfsi.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixunssfsi.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixunssfsi.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(floatsisf.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(floatsisf.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(floatsisf.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_cmp.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_cmp.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_cmp.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_inf.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_inf.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_inf.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_nan.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_nan.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_nan.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscA.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscA.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscA.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscB.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscB.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscB.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_round.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_round.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_round.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_split3.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_split3.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_split3.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_zero.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_zero.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_zero.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3x.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3x.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3x.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(sqrt.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(sqrt.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(sqrt.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen_P.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen_P.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen_P.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fputc.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fputc.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fputc.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(ultoa_invert.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(ultoa_invert.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(ultoa_invert.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_mpack.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_mpack.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_mpack.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_norm2.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_norm2.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_norm2.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .text.libgcc   0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text.libgcc   0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text.libgcc   0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text.libgcc   0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .text.libgcc   0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .text.libgcc   0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eewr_block_xmega.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eewr_block_xmega.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eewr_block_xmega.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eerd_block.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eerd_block.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eerd_block.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(ccp_write.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(ccp_write.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(ccp_write.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(abort.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(abort.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(abort.o)
+ .text          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(memcpy.o)
+ .data          0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(memcpy.o)
+ .bss           0x0000000000000000        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(memcpy.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x0000000000000000 0x0000000000100000 xr
+data             0x0000000000806000 0x000000000000ffa0 rw !x
+eeprom           0x0000000000810000 0x0000000000010000 rw !x
+fuse             0x0000000000820000 0x0000000000000010 rw !x
+lock             0x0000000000830000 0x0000000000000400 rw !x
+signature        0x0000000000840000 0x0000000000000400 rw !x
+user_signatures  0x0000000000850000 0x0000000000000400 rw !x
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x806000
+LOAD /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+LOAD build/obj/adc.c.o
+LOAD build/obj/calib.c.o
+LOAD build/obj/current.c.o
+LOAD build/obj/error_handler.c.o
+LOAD build/obj/evsys.c.o
+LOAD build/obj/filter.c.o
+LOAD build/obj/fuse.c.o
+LOAD build/obj/gpio.c.o
+LOAD build/obj/i2c.c.o
+LOAD build/obj/i2c_commands.c.o
+LOAD build/obj/main.c.o
+LOAD build/obj/relay.c.o
+LOAD build/obj/storage.c.o
+LOAD build/obj/switches.c.o
+LOAD build/obj/timer.c.o
+LOAD build/obj/uart.c.o
+LOAD build/obj/uart_io.c.o
+LOAD build/obj/voltage_detector.c.o
+LOAD /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a
+LOAD /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libm.a
+Address of section .text set to 0x2000
+START GROUP
+LOAD /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a
+LOAD /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libm.a
+LOAD /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a
+LOAD /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a
+END GROUP
+                0x0000000000100000                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x100000
+                0x000000000000ffa0                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                0x0000000000010000                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x0000000000000010]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x0000000000000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x0000000000000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x0000000000002000     0x31a8
+ *(.vectors)
+ .vectors       0x0000000000002000       0x90 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+                0x0000000000002000                __vectors
+                0x0000000000002000                __vector_default
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x0000000000002090                . = ALIGN (0x2)
+                0x0000000000002090                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x0000000000002090        0x0 linker stubs
+ *(.trampolines*)
+                0x0000000000002090                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem.*)
+                0x0000000000002090                . = ALIGN (0x2)
+ *(.lowtext)
+ *(.lowtext*)
+                0x0000000000002090                __ctors_start = .
+ *(.ctors)
+                0x0000000000002090                __ctors_end = .
+                0x0000000000002090                __dtors_start = .
+ *(.dtors)
+                0x0000000000002090                __dtors_end = .
+ SORT_BY_NAME(*)(.ctors)
+ SORT_BY_NAME(*)(.dtors)
+ *(.init0)
+ .init0         0x0000000000002090        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+                0x0000000000002090                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x0000000000002090        0xc /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x000000000000209c       0x16 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+                0x000000000000209c                __do_copy_data
+ .init4         0x00000000000020b2       0x10 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+                0x00000000000020b2                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x00000000000020c2        0x8 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ *(.init9)
+ *(.text)
+ .text          0x00000000000020ca        0x4 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+                0x00000000000020ca                __vector_22
+                0x00000000000020ca                __vector_28
+                0x00000000000020ca                __vector_1
+                0x00000000000020ca                __vector_32
+                0x00000000000020ca                __vector_34
+                0x00000000000020ca                __vector_24
+                0x00000000000020ca                __vector_12
+                0x00000000000020ca                __bad_interrupt
+                0x00000000000020ca                __vector_6
+                0x00000000000020ca                __vector_31
+                0x00000000000020ca                __vector_35
+                0x00000000000020ca                __vector_3
+                0x00000000000020ca                __vector_23
+                0x00000000000020ca                __vector_30
+                0x00000000000020ca                __vector_25
+                0x00000000000020ca                __vector_11
+                0x00000000000020ca                __vector_13
+                0x00000000000020ca                __vector_17
+                0x00000000000020ca                __vector_19
+                0x00000000000020ca                __vector_7
+                0x00000000000020ca                __vector_27
+                0x00000000000020ca                __vector_5
+                0x00000000000020ca                __vector_33
+                0x00000000000020ca                __vector_4
+                0x00000000000020ca                __vector_9
+                0x00000000000020ca                __vector_2
+                0x00000000000020ca                __vector_21
+                0x00000000000020ca                __vector_8
+                0x00000000000020ca                __vector_10
+                0x00000000000020ca                __vector_16
+                0x00000000000020ca                __vector_20
+                0x00000000000020ce                . = ALIGN (0x2)
+ *(.text.*)
+ .text.adc_init
+                0x00000000000020ce       0x14 build/obj/adc.c.o
+                0x00000000000020ce                adc_init
+ .text.adc_config
+                0x00000000000020e2       0xb6 build/obj/adc.c.o
+                0x00000000000020e2                adc_config
+ .text.calib_get
+                0x0000000000002198       0x5c build/obj/calib.c.o
+                0x0000000000002198                calib_get
+ .text.calib_init
+                0x00000000000021f4       0x7e build/obj/calib.c.o
+                0x00000000000021f4                calib_init
+ .text.calib_set
+                0x0000000000002272      0x198 build/obj/calib.c.o
+                0x0000000000002272                calib_set
+ .text.calib_set_k
+                0x000000000000240a       0xc2 build/obj/calib.c.o
+                0x000000000000240a                calib_set_k
+ .text.__vector_26
+                0x00000000000024cc       0x98 build/obj/current.c.o
+                0x00000000000024cc                __vector_26
+ .text.current_init
+                0x0000000000002564       0x4a build/obj/current.c.o
+                0x0000000000002564                current_init
+ .text.current_get_rms
+                0x00000000000025ae       0x4a build/obj/current.c.o
+                0x00000000000025ae                current_get_rms
+ .text.current_get_freq
+                0x00000000000025f8       0x4a build/obj/current.c.o
+                0x00000000000025f8                current_get_freq
+ .text.current_get_phase
+                0x0000000000002642       0x4a build/obj/current.c.o
+                0x0000000000002642                current_get_phase
+ .text.current_fire
+                0x000000000000268c      0xb7a build/obj/current.c.o
+                0x000000000000268c                current_fire
+ .text.current_get_metrics
+                0x0000000000003206       0x28 build/obj/current.c.o
+                0x0000000000003206                current_get_metrics
+ .text.current_enable_sync
+                0x000000000000322e        0x8 build/obj/current.c.o
+                0x000000000000322e                current_enable_sync
+ .text.current_disable_sync
+                0x0000000000003236        0x6 build/obj/current.c.o
+                0x0000000000003236                current_disable_sync
+ .text.current_set_sync
+                0x000000000000323c       0x1a build/obj/current.c.o
+                0x000000000000323c                current_set_sync
+ .text.current_set_calib_pending
+                0x0000000000003256       0x16 build/obj/current.c.o
+                0x0000000000003256                current_set_calib_pending
+ .text.error_fault_handler
+                0x000000000000326c       0x24 build/obj/error_handler.c.o
+                0x000000000000326c                error_fault_handler
+ .text.evsys_init
+                0x0000000000003290       0x14 build/obj/evsys.c.o
+                0x0000000000003290                evsys_init
+ .text.evsys_tcb1_adc0
+                0x00000000000032a4       0x24 build/obj/evsys.c.o
+                0x00000000000032a4                evsys_tcb1_adc0
+ .text.filter_init
+                0x00000000000032c8        0xa build/obj/filter.c.o
+                0x00000000000032c8                filter_init
+ .text.filter_new_sample
+                0x00000000000032d2      0x316 build/obj/filter.c.o
+                0x00000000000032d2                filter_new_sample
+ .text.__vector_29
+                0x00000000000035e8       0x68 build/obj/gpio.c.o
+                0x00000000000035e8                __vector_29
+ .text.gpio_init
+                0x0000000000003650       0x14 build/obj/gpio.c.o
+                0x0000000000003650                gpio_init
+ .text.gpio_config
+                0x0000000000003664       0xd0 build/obj/gpio.c.o
+                0x0000000000003664                gpio_config
+ .text.gpio_set
+                0x0000000000003734       0x72 build/obj/gpio.c.o
+                0x0000000000003734                gpio_set
+ .text.gpio_clear
+                0x00000000000037a6       0x72 build/obj/gpio.c.o
+                0x00000000000037a6                gpio_clear
+ .text.gpio_read
+                0x0000000000003818       0x44 build/obj/gpio.c.o
+                0x0000000000003818                gpio_read
+ .text.__vector_18
+                0x000000000000385c      0x104 build/obj/i2c.c.o
+                0x000000000000385c                __vector_18
+ .text.i2c_init
+                0x0000000000003960       0x64 build/obj/i2c.c.o
+                0x0000000000003960                i2c_init
+ .text.i2c_config
+                0x00000000000039c4       0x20 build/obj/i2c.c.o
+                0x00000000000039c4                i2c_config
+ .text.i2c_get_real_addr
+                0x00000000000039e4        0x4 build/obj/i2c.c.o
+                0x00000000000039e4                i2c_get_real_addr
+ .text.data_cb  0x00000000000039e8       0xf2 build/obj/i2c_commands.c.o
+ .text.stop_cb  0x0000000000003ada       0x2a build/obj/i2c_commands.c.o
+ .text.i2c_commands_init
+                0x0000000000003b04       0x1e build/obj/i2c_commands.c.o
+                0x0000000000003b04                i2c_commands_init
+ .text.i2c_fire
+                0x0000000000003b22       0xfc build/obj/i2c_commands.c.o
+                0x0000000000003b22                i2c_fire
+ .text.startup.main
+                0x0000000000003c1e      0x2b6 build/obj/main.c.o
+                0x0000000000003c1e                main
+ .text.relay_init
+                0x0000000000003ed4       0x2a build/obj/relay.c.o
+                0x0000000000003ed4                relay_init
+ .text.relay_set
+                0x0000000000003efe       0x54 build/obj/relay.c.o
+                0x0000000000003efe                relay_set
+ .text.relay_reset
+                0x0000000000003f52       0x52 build/obj/relay.c.o
+                0x0000000000003f52                relay_reset
+ .text.relay_get
+                0x0000000000003fa4       0x24 build/obj/relay.c.o
+                0x0000000000003fa4                relay_get
+ .text.storage_init
+                0x0000000000003fc8       0x78 build/obj/storage.c.o
+                0x0000000000003fc8                storage_init
+ .text.storage_read
+                0x0000000000004040       0x20 build/obj/storage.c.o
+                0x0000000000004040                storage_read
+ .text.storage_write
+                0x0000000000004060       0x4a build/obj/storage.c.o
+                0x0000000000004060                storage_write
+ .text.switches_init
+                0x00000000000040aa       0x6c build/obj/switches.c.o
+                0x00000000000040aa                switches_init
+ .text.switches_read
+                0x0000000000004116       0xc4 build/obj/switches.c.o
+                0x0000000000004116                switches_read
+ .text.switches_get_addr
+                0x00000000000041da        0x8 build/obj/switches.c.o
+                0x00000000000041da                switches_get_addr
+ .text.switches_get_fuse
+                0x00000000000041e2       0x16 build/obj/switches.c.o
+                0x00000000000041e2                switches_get_fuse
+ .text.switches_get_connector
+                0x00000000000041f8        0x8 build/obj/switches.c.o
+                0x00000000000041f8                switches_get_connector
+ .text.__vector_14
+                0x0000000000004200       0x58 build/obj/timer.c.o
+                0x0000000000004200                __vector_14
+ .text.__vector_15
+                0x0000000000004258       0x66 build/obj/timer.c.o
+                0x0000000000004258                __vector_15
+ .text.timer_tcb0_init
+                0x00000000000042be       0x48 build/obj/timer.c.o
+                0x00000000000042be                timer_tcb0_init
+ .text.timer_tcb0_start
+                0x0000000000004306       0x1a build/obj/timer.c.o
+                0x0000000000004306                timer_tcb0_start
+ .text.timer_tcb1_init
+                0x0000000000004320       0x36 build/obj/timer.c.o
+                0x0000000000004320                timer_tcb1_init
+ .text.timer_tcb1_start
+                0x0000000000004356       0x22 build/obj/timer.c.o
+                0x0000000000004356                timer_tcb1_start
+ .text.timer_tcb1_stop
+                0x0000000000004378       0x1a build/obj/timer.c.o
+                0x0000000000004378                timer_tcb1_stop
+ .text.millis   0x0000000000004392       0x34 build/obj/timer.c.o
+                0x0000000000004392                millis
+ .text.uart_init
+                0x00000000000043c6       0x84 build/obj/uart.c.o
+                0x00000000000043c6                uart_init
+ .text.uart_tx  0x000000000000444a       0x26 build/obj/uart.c.o
+                0x000000000000444a                uart_tx
+ .text.uart_putchar
+                0x0000000000004470        0xa build/obj/uart_io.c.o
+ .text.uart_io_init
+                0x000000000000447a       0x10 build/obj/uart_io.c.o
+                0x000000000000447a                uart_io_init
+ .text.voltage_detector_init
+                0x000000000000448a       0x2c build/obj/voltage_detector.c.o
+                0x000000000000448a                voltage_detector_init
+ .text.voltage_detector_opto_int
+                0x00000000000044b6       0x1c build/obj/voltage_detector.c.o
+                0x00000000000044b6                voltage_detector_opto_int
+ .text.avr-libc
+                0x00000000000044d2        0x6 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(exit.o)
+                0x00000000000044d2                exit
+ .text.avr-libc
+                0x00000000000044d8       0x2c /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o)
+                0x00000000000044d8                printf
+ .text.avr-libc
+                0x0000000000004504       0x58 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(puts.o)
+                0x0000000000004504                puts
+ .text.avr-libc.fplib
+                0x000000000000455c        0xe /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3.o)
+                0x000000000000455c                __subsf3
+                0x000000000000455e                __addsf3
+ .text.avr-libc.fplib
+                0x000000000000456a       0xcc /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(addsf3x.o)
+                0x000000000000458c                __addsf3x
+ .text.avr-libc.fplib
+                0x0000000000004636        0xa /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(cmpsf2.o)
+                0x0000000000004636                __lesf2
+                0x0000000000004636                __nesf2
+                0x0000000000004636                __eqsf2
+                0x0000000000004636                __cmpsf2
+                0x0000000000004636                __ltsf2
+ .text.avr-libc.fplib
+                0x0000000000004640        0x8 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3.o)
+                0x0000000000004640                __divsf3
+ .text.avr-libc.fplib
+                0x0000000000004648       0xdc /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(divsf3x.o)
+                0x0000000000004668                __divsf3x
+                0x000000000000466e                __divsf3_pse
+ .text.avr-libc.fplib
+                0x0000000000004724        0xe /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixsfsi.o)
+                0x0000000000004724                __fixsfsi
+ .text.avr-libc.fplib
+                0x0000000000004732       0x5e /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fixunssfsi.o)
+                0x0000000000004732                __fixunssfsi
+ .text.avr-libc.fplib
+                0x0000000000004790       0x7a /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(floatsisf.o)
+                0x0000000000004790                __floatunsisf
+                0x0000000000004794                __floatsisf
+ .text.avr-libc.fplib
+                0x000000000000480a       0x48 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_cmp.o)
+                0x000000000000480a                __fp_cmp
+ .text.avr-libc.fplib
+                0x0000000000004852        0xc /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_inf.o)
+                0x0000000000004852                __fp_inf
+ .text.avr-libc.fplib
+                0x000000000000485e        0x6 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_nan.o)
+                0x000000000000485e                __fp_nan
+ .text.avr-libc.fplib
+                0x0000000000004864        0xe /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscA.o)
+                0x0000000000004864                __fp_pscA
+ .text.avr-libc.fplib
+                0x0000000000004872        0xe /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_pscB.o)
+                0x0000000000004872                __fp_pscB
+ .text.avr-libc.fplib
+                0x0000000000004880       0x22 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_round.o)
+                0x0000000000004880                __fp_round
+ .text.avr-libc.fplib
+                0x00000000000048a2       0x44 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_split3.o)
+                0x00000000000048a2                __fp_split3
+                0x00000000000048b2                __fp_splitA
+ .text.avr-libc.fplib
+                0x00000000000048e6        0xe /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_zero.o)
+                0x00000000000048e6                __fp_zero
+                0x00000000000048e8                __fp_szero
+ .text.avr-libc.fplib
+                0x00000000000048f4        0x8 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3.o)
+                0x00000000000048f4                __mulsf3
+ .text.avr-libc.fplib
+                0x00000000000048fc       0xd2 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(mulsf3x.o)
+                0x000000000000491a                __mulsf3x
+                0x0000000000004920                __mulsf3_pse
+ .text.avr-libc.fplib
+                0x00000000000049ce       0x8c /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(sqrt.o)
+                0x00000000000049da                sqrt
+                0x00000000000049da                sqrtf
+ .text.avr-libc
+                0x0000000000004a5a      0x402 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o)
+                0x0000000000004a5a                vfprintf
+ .text.avr-libc
+                0x0000000000004e5c       0x16 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen_P.o)
+                0x0000000000004e5c                strnlen_P
+ .text.avr-libc
+                0x0000000000004e72       0x16 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(strnlen.o)
+                0x0000000000004e72                strnlen
+ .text.avr-libc
+                0x0000000000004e88       0x60 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fputc.o)
+                0x0000000000004e88                fputc
+ .text.avr-libc
+                0x0000000000004ee8       0xbc /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(ultoa_invert.o)
+                0x0000000000004ee8                __ultoa_invert
+ .text.avr-libc.fplib
+                0x0000000000004fa4       0x1c /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_mpack.o)
+                0x0000000000004fa4                __fp_mpack
+                0x0000000000004fa8                __fp_mpack_finite
+ .text.avr-libc.fplib
+                0x0000000000004fc0        0xe /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fp_norm2.o)
+                0x0000000000004fc0                __fp_norm2
+ .text.libgcc.div
+                0x0000000000004fce       0x28 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+                0x0000000000004fce                __udivmodhi4
+ .text.libgcc.div
+                0x0000000000004ff6       0x44 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+                0x0000000000004ff6                __udivmodsi4
+ .text.libgcc   0x000000000000503a        0xc /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+                0x000000000000503a                __tablejump2__
+ .text.libgcc.prologue
+                0x0000000000005046       0x32 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+                0x0000000000005046                __prologue_saves__
+ .text.libgcc.prologue
+                0x0000000000005078       0x30 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+                0x0000000000005078                __epilogue_restores__
+ .text.libgcc   0x00000000000050a8       0x18 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+                0x00000000000050a8                __adddi3_s8
+ .text.libgcc   0x00000000000050c0       0x12 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+                0x00000000000050c0                __cmpdi2
+ .text.libgcc   0x00000000000050d2       0x18 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+                0x00000000000050d2                __cmpdi2_s8
+ .text.avr-libc
+                0x00000000000050ea       0x40 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eewr_block_xmega.o)
+                0x00000000000050ea                eeprom_write_block
+ .text.avr-libc
+                0x000000000000512a        0x8 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eerd_block.o)
+                0x000000000000512a                eeprom_read_block
+ .text.avr-libc
+                0x0000000000005132        0xc /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(ccp_write.o)
+                0x0000000000005132                ccp_write_io
+ .text.avr-libc
+                0x000000000000513e        0xa /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(abort.o)
+                0x000000000000513e                abort
+ .text.avr-libc
+                0x0000000000005148       0x12 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(memcpy.o)
+                0x0000000000005148                memcpy
+                0x000000000000515a                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x000000000000515a        0x0 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+                0x000000000000515a                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x000000000000515a        0x4 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ *(.fini0)
+ *(.hightext)
+ *(.hightext*)
+ *(.progmemx.*)
+                0x000000000000515e                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ .jumptables.gcc.data_cb
+                0x000000000000515e       0x38 build/obj/i2c_commands.c.o
+ .jumptables.gcc.i2c_fire
+                0x0000000000005196       0x12 build/obj/i2c_commands.c.o
+                0x00000000000051a8                _etext = .
+
+.data           0x0000000000806000      0x41e load address 0x00000000000051a8
+                0x0000000000806000                PROVIDE (__data_start = .)
+ *(.data)
+ *(.data*)
+ .data.sync_enabled
+                0x0000000000806000        0x1 build/obj/current.c.o
+ .data.mystdout
+                0x0000000000806001        0xe build/obj/uart_io.c.o
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.CSWTCH.3
+                0x000000000080600f       0x54 build/obj/adc.c.o
+ .rodata.calib_init.str1.1
+                0x0000000000806063       0x2b build/obj/calib.c.o
+ .rodata.calib_set.str1.1
+                0x000000000080608e       0x82 build/obj/calib.c.o
+ .rodata.calib_set_k.str1.1
+                0x0000000000806110       0x65 build/obj/calib.c.o
+ .rodata.current_fire.str1.1
+                0x0000000000806175       0xcc build/obj/current.c.o
+                                         0xce (size before relaxing)
+ .rodata.error_fault_handler.str1.1
+                0x0000000000806241       0x27 build/obj/error_handler.c.o
+ .rodata.__vector_18.str1.1
+                0x0000000000806268       0x32 build/obj/i2c.c.o
+ .rodata.stop_cb.str1.1
+                0x000000000080629a       0x21 build/obj/i2c_commands.c.o
+ .rodata.i2c_fire.str1.1
+                0x00000000008062bb       0x5f build/obj/i2c_commands.c.o
+ .rodata.main.str1.1
+                0x000000000080631a       0xe0 build/obj/main.c.o
+ .rodata.sw_output_list
+                0x00000000008063fa        0x4 build/obj/switches.c.o
+ .rodata.sw_input_list
+                0x00000000008063fe        0x3 build/obj/switches.c.o
+ .rodata.__vector_15.str1.1
+                0x0000000000806401       0x1c build/obj/timer.c.o
+ *(.gnu.linkonce.r*)
+                0x000000000080641e                . = ALIGN (0x2)
+ *fill*         0x000000000080641d        0x1 
+                0x000000000080641e                _edata = .
+                0x000000000080641e                PROVIDE (__data_end = .)
+
+.bss            0x000000000080641e      0x474
+                0x000000000080641e                PROVIDE (__bss_start = .)
+ *(.bss)
+ .bss           0x000000000080641e        0x6 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(iob.o)
+                0x000000000080641e                __iob
+ *(.bss*)
+ .bss.flag_init
+                0x0000000000806424        0x1 build/obj/adc.c.o
+ .bss.zero_current
+                0x0000000000806425        0x2 build/obj/calib.c.o
+ .bss.flag_init
+                0x0000000000806427        0x1 build/obj/calib.c.o
+ .bss.sync_counter
+                0x0000000000806428        0x2 build/obj/current.c.o
+ .bss.f_samples
+                0x000000000080642a      0x200 build/obj/current.c.o
+ .bss.filter    0x000000000080662a       0x10 build/obj/current.c.o
+ .bss.calib_current
+                0x000000000080663a        0x1 build/obj/current.c.o
+ .bss.calib_val
+                0x000000000080663b        0x4 build/obj/current.c.o
+ .bss.state     0x000000000080663f        0x1 build/obj/current.c.o
+ .bss.n_cross   0x0000000000806640        0x2 build/obj/current.c.o
+ .bss.n_sample  0x0000000000806642        0x2 build/obj/current.c.o
+ .bss.samples   0x0000000000806644      0x200 build/obj/current.c.o
+ .bss.freq      0x0000000000806844        0x4 build/obj/current.c.o
+ .bss.phase     0x0000000000806848        0x4 build/obj/current.c.o
+ .bss.rms       0x000000000080684c        0x4 build/obj/current.c.o
+ .bss.avg       0x0000000000806850        0x2 build/obj/current.c.o
+ .bss.pk_pk     0x0000000000806852        0x2 build/obj/current.c.o
+ .bss.min       0x0000000000806854        0x2 build/obj/current.c.o
+ .bss.max       0x0000000000806856        0x2 build/obj/current.c.o
+ .bss.time_init
+                0x0000000000806858        0x4 build/obj/current.c.o
+ .bss.flag_calib_pending
+                0x000000000080685c        0x1 build/obj/current.c.o
+ .bss.flag_sync_wait
+                0x000000000080685d        0x1 build/obj/current.c.o
+ .bss.flag_done
+                0x000000000080685e        0x1 build/obj/current.c.o
+ .bss.flag_init
+                0x000000000080685f        0x1 build/obj/current.c.o
+ .bss.flag_init
+                0x0000000000806860        0x1 build/obj/evsys.c.o
+ .bss.flag_init
+                0x0000000000806861        0x1 build/obj/gpio.c.o
+ .bss.data_cb   0x0000000000806862        0x2 build/obj/i2c.c.o
+ .bss.stop_cb   0x0000000000806864        0x2 build/obj/i2c.c.o
+ .bss.addr      0x0000000000806866        0x1 build/obj/i2c.c.o
+ .bss.flag_init
+                0x0000000000806867        0x1 build/obj/i2c.c.o
+ .bss.calib_val
+                0x0000000000806868        0x4 build/obj/i2c_commands.c.o
+ .bss.metrics   0x000000000080686c        0x6 build/obj/i2c_commands.c.o
+ .bss.pending_data
+                0x0000000000806872        0x1 build/obj/i2c_commands.c.o
+ .bss.pending_op
+                0x0000000000806873        0x1 build/obj/i2c_commands.c.o
+ .bss.state     0x0000000000806874        0x1 build/obj/i2c_commands.c.o
+ .bss.opcode    0x0000000000806875        0x1 build/obj/i2c_commands.c.o
+ .bss.flag_init
+                0x0000000000806876        0x1 build/obj/i2c_commands.c.o
+ .bss.reset_flag
+                0x0000000000806877        0x1 build/obj/main.c.o
+                0x0000000000806877                reset_flag
+ .bss.flag_init
+                0x0000000000806878        0x1 build/obj/relay.c.o
+ .bss.storage_data
+                0x0000000000806879        0x9 build/obj/storage.c.o
+ .bss.flag_init
+                0x0000000000806882        0x1 build/obj/storage.c.o
+ .bss.switches_status
+                0x0000000000806883        0x2 build/obj/switches.c.o
+ .bss.flag_init
+                0x0000000000806885        0x1 build/obj/switches.c.o
+ .bss.timer_tcb0_counter
+                0x0000000000806886        0x4 build/obj/timer.c.o
+ .bss.flag_init_tcb1
+                0x000000000080688a        0x1 build/obj/timer.c.o
+ .bss.flag_init_tcb0
+                0x000000000080688b        0x1 build/obj/timer.c.o
+ .bss.flag_init
+                0x000000000080688c        0x1 build/obj/uart.c.o
+ .bss.last_opto
+                0x000000000080688d        0x4 build/obj/voltage_detector.c.o
+ .bss.flag_init
+                0x0000000000806891        0x1 build/obj/voltage_detector.c.o
+ *(COMMON)
+                0x0000000000806892                PROVIDE (__bss_end = .)
+                0x00000000000051a8                __data_load_start = LOADADDR (.data)
+                0x00000000000055c6                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0000000000806892        0x0
+                [!provide]                        PROVIDE (__noinit_start = .)
+ *(.noinit .noinit.* .gnu.linkonce.n.*)
+                [!provide]                        PROVIDE (__noinit_end = .)
+                0x0000000000806892                _end = .
+                [!provide]                        PROVIDE (__heap_start = .)
+
+.eeprom         0x0000000000810000        0x0
+ *(.eeprom*)
+                0x0000000000810000                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x37
+ *(.comment)
+ .comment       0x0000000000000000       0x37 build/obj/adc.c.o
+                                         0x38 (size before relaxing)
+ .comment       0x0000000000000037       0x38 build/obj/calib.c.o
+ .comment       0x0000000000000037       0x38 build/obj/current.c.o
+ .comment       0x0000000000000037       0x38 build/obj/error_handler.c.o
+ .comment       0x0000000000000037       0x38 build/obj/evsys.c.o
+ .comment       0x0000000000000037       0x38 build/obj/filter.c.o
+ .comment       0x0000000000000037       0x38 build/obj/gpio.c.o
+ .comment       0x0000000000000037       0x38 build/obj/i2c.c.o
+ .comment       0x0000000000000037       0x38 build/obj/i2c_commands.c.o
+ .comment       0x0000000000000037       0x38 build/obj/main.c.o
+ .comment       0x0000000000000037       0x38 build/obj/relay.c.o
+ .comment       0x0000000000000037       0x38 build/obj/storage.c.o
+ .comment       0x0000000000000037       0x38 build/obj/switches.c.o
+ .comment       0x0000000000000037       0x38 build/obj/timer.c.o
+ .comment       0x0000000000000037       0x38 build/obj/uart.c.o
+ .comment       0x0000000000000037       0x38 build/obj/uart_io.c.o
+ .comment       0x0000000000000037       0x38 build/obj/voltage_detector.c.o
+ .comment       0x0000000000000037       0x38 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(iob.o)
+ .comment       0x0000000000000037       0x38 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(printf.o)
+ .comment       0x0000000000000037       0x38 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(puts.o)
+ .comment       0x0000000000000037       0x38 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(vfprintf_std.o)
+ .comment       0x0000000000000037       0x38 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libc.a(fputc.o)
+ .comment       0x0000000000000037       0x38 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/libavr64dd28.a(eewr_block_xmega.o)
+
+.note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x530
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x30 build/obj/adc.c.o
+ .debug_aranges
+                0x0000000000000030       0x38 build/obj/calib.c.o
+ .debug_aranges
+                0x0000000000000068       0x90 build/obj/current.c.o
+ .debug_aranges
+                0x00000000000000f8       0x20 build/obj/error_handler.c.o
+ .debug_aranges
+                0x0000000000000118       0x28 build/obj/evsys.c.o
+ .debug_aranges
+                0x0000000000000140       0x28 build/obj/filter.c.o
+ .debug_aranges
+                0x0000000000000168       0x50 build/obj/gpio.c.o
+ .debug_aranges
+                0x00000000000001b8       0x38 build/obj/i2c.c.o
+ .debug_aranges
+                0x00000000000001f0       0x38 build/obj/i2c_commands.c.o
+ .debug_aranges
+                0x0000000000000228       0x20 build/obj/main.c.o
+ .debug_aranges
+                0x0000000000000248       0x38 build/obj/relay.c.o
+ .debug_aranges
+                0x0000000000000280       0x30 build/obj/storage.c.o
+ .debug_aranges
+                0x00000000000002b0       0x40 build/obj/switches.c.o
+ .debug_aranges
+                0x00000000000002f0       0x60 build/obj/timer.c.o
+ .debug_aranges
+                0x0000000000000350       0x28 build/obj/uart.c.o
+ .debug_aranges
+                0x0000000000000378       0x28 build/obj/uart_io.c.o
+ .debug_aranges
+                0x00000000000003a0       0x30 build/obj/voltage_detector.c.o
+ .debug_aranges
+                0x00000000000003d0       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .debug_aranges
+                0x00000000000003f0       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .debug_aranges
+                0x0000000000000410       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .debug_aranges
+                0x0000000000000430       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .debug_aranges
+                0x0000000000000450       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .debug_aranges
+                0x0000000000000470       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .debug_aranges
+                0x0000000000000490       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .debug_aranges
+                0x00000000000004b0       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .debug_aranges
+                0x00000000000004d0       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .debug_aranges
+                0x00000000000004f0       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .debug_aranges
+                0x0000000000000510       0x20 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x7bd5
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000     0x22a4 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ .debug_info    0x00000000000022a4      0x5d7 build/obj/adc.c.o
+ .debug_info    0x000000000000287b      0x408 build/obj/calib.c.o
+ .debug_info    0x0000000000002c83     0x103e build/obj/current.c.o
+ .debug_info    0x0000000000003cc1      0x146 build/obj/error_handler.c.o
+ .debug_info    0x0000000000003e07      0x46b build/obj/evsys.c.o
+ .debug_info    0x0000000000004272      0x2a9 build/obj/filter.c.o
+ .debug_info    0x000000000000451b      0x484 build/obj/gpio.c.o
+ .debug_info    0x000000000000499f      0x3f6 build/obj/i2c.c.o
+ .debug_info    0x0000000000004d95      0x667 build/obj/i2c_commands.c.o
+ .debug_info    0x00000000000053fc      0xe3f build/obj/main.c.o
+ .debug_info    0x000000000000623b      0x438 build/obj/relay.c.o
+ .debug_info    0x0000000000006673      0x282 build/obj/storage.c.o
+ .debug_info    0x00000000000068f5      0x434 build/obj/switches.c.o
+ .debug_info    0x0000000000006d29      0x3c8 build/obj/timer.c.o
+ .debug_info    0x00000000000070f1      0x3ed build/obj/uart.c.o
+ .debug_info    0x00000000000074de      0x23c build/obj/uart_io.c.o
+ .debug_info    0x000000000000771a      0x32f build/obj/voltage_detector.c.o
+ .debug_info    0x0000000000007a49       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .debug_info    0x0000000000007a6d       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .debug_info    0x0000000000007a91       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .debug_info    0x0000000000007ab5       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .debug_info    0x0000000000007ad9       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .debug_info    0x0000000000007afd       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .debug_info    0x0000000000007b21       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .debug_info    0x0000000000007b45       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .debug_info    0x0000000000007b69       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .debug_info    0x0000000000007b8d       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .debug_info    0x0000000000007bb1       0x24 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+
+.debug_abbrev   0x0000000000000000     0x412d
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000     0x20ce /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ .debug_abbrev  0x00000000000020ce      0x20e build/obj/adc.c.o
+ .debug_abbrev  0x00000000000022dc      0x1c6 build/obj/calib.c.o
+ .debug_abbrev  0x00000000000024a2      0x4a5 build/obj/current.c.o
+ .debug_abbrev  0x0000000000002947       0xd4 build/obj/error_handler.c.o
+ .debug_abbrev  0x0000000000002a1b       0xe6 build/obj/evsys.c.o
+ .debug_abbrev  0x0000000000002b01      0x16b build/obj/filter.c.o
+ .debug_abbrev  0x0000000000002c6c      0x18c build/obj/gpio.c.o
+ .debug_abbrev  0x0000000000002df8      0x1bb build/obj/i2c.c.o
+ .debug_abbrev  0x0000000000002fb3      0x2ee build/obj/i2c_commands.c.o
+ .debug_abbrev  0x00000000000032a1      0x2d5 build/obj/main.c.o
+ .debug_abbrev  0x0000000000003576      0x1a3 build/obj/relay.c.o
+ .debug_abbrev  0x0000000000003719      0x15b build/obj/storage.c.o
+ .debug_abbrev  0x0000000000003874      0x1a6 build/obj/switches.c.o
+ .debug_abbrev  0x0000000000003a1a      0x1a7 build/obj/timer.c.o
+ .debug_abbrev  0x0000000000003bc1      0x1af build/obj/uart.c.o
+ .debug_abbrev  0x0000000000003d70      0x196 build/obj/uart_io.c.o
+ .debug_abbrev  0x0000000000003f06      0x14b build/obj/voltage_detector.c.o
+ .debug_abbrev  0x0000000000004051       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .debug_abbrev  0x0000000000004065       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .debug_abbrev  0x0000000000004079       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .debug_abbrev  0x000000000000408d       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .debug_abbrev  0x00000000000040a1       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .debug_abbrev  0x00000000000040b5       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .debug_abbrev  0x00000000000040c9       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .debug_abbrev  0x00000000000040dd       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .debug_abbrev  0x00000000000040f1       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .debug_abbrev  0x0000000000004105       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .debug_abbrev  0x0000000000004119       0x14 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+
+.debug_line     0x0000000000000000     0x4798
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000       0x1d /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ .debug_line    0x000000000000001d      0x2e4 build/obj/adc.c.o
+ .debug_line    0x0000000000000301      0x2ba build/obj/calib.c.o
+ .debug_line    0x00000000000005bb      0xe0d build/obj/current.c.o
+ .debug_line    0x00000000000013c8       0x85 build/obj/error_handler.c.o
+ .debug_line    0x000000000000144d      0x12d build/obj/evsys.c.o
+ .debug_line    0x000000000000157a      0x2db build/obj/filter.c.o
+ .debug_line    0x0000000000001855      0x70f build/obj/gpio.c.o
+ .debug_line    0x0000000000001f64      0x450 build/obj/i2c.c.o
+ .debug_line    0x00000000000023b4      0x541 build/obj/i2c_commands.c.o
+ .debug_line    0x00000000000028f5      0x706 build/obj/main.c.o
+ .debug_line    0x0000000000002ffb      0x26d build/obj/relay.c.o
+ .debug_line    0x0000000000003268      0x202 build/obj/storage.c.o
+ .debug_line    0x000000000000346a      0x443 build/obj/switches.c.o
+ .debug_line    0x00000000000038ad      0x476 build/obj/timer.c.o
+ .debug_line    0x0000000000003d23      0x1f1 build/obj/uart.c.o
+ .debug_line    0x0000000000003f14       0xb4 build/obj/uart_io.c.o
+ .debug_line    0x0000000000003fc8      0x173 build/obj/voltage_detector.c.o
+ .debug_line    0x000000000000413b       0xbd /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .debug_line    0x00000000000041f8      0x111 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .debug_line    0x0000000000004309       0x51 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .debug_line    0x000000000000435a       0x69 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .debug_line    0x00000000000043c3       0x87 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .debug_line    0x000000000000444a       0x75 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .debug_line    0x00000000000044bf       0xdb /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .debug_line    0x000000000000459a       0xd5 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .debug_line    0x000000000000466f       0x69 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .debug_line    0x00000000000046d8       0x57 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .debug_line    0x000000000000472f       0x69 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+
+.debug_frame    0x0000000000000000      0x9f0
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000       0x44 build/obj/adc.c.o
+ .debug_frame   0x0000000000000044       0xec build/obj/calib.c.o
+ .debug_frame   0x0000000000000130      0x1fc build/obj/current.c.o
+ .debug_frame   0x000000000000032c       0x40 build/obj/error_handler.c.o
+ .debug_frame   0x000000000000036c       0x34 build/obj/evsys.c.o
+ .debug_frame   0x00000000000003a0       0x94 build/obj/filter.c.o
+ .debug_frame   0x0000000000000434       0xcc build/obj/gpio.c.o
+ .debug_frame   0x0000000000000500       0xb0 build/obj/i2c.c.o
+ .debug_frame   0x00000000000005b0       0x80 build/obj/i2c_commands.c.o
+ .debug_frame   0x0000000000000630       0x2c build/obj/main.c.o
+ .debug_frame   0x000000000000065c       0x8c build/obj/relay.c.o
+ .debug_frame   0x00000000000006e8       0x5c build/obj/storage.c.o
+ .debug_frame   0x0000000000000744       0xc0 build/obj/switches.c.o
+ .debug_frame   0x0000000000000804      0x114 build/obj/timer.c.o
+ .debug_frame   0x0000000000000918       0x50 build/obj/uart.c.o
+ .debug_frame   0x0000000000000968       0x34 build/obj/uart_io.c.o
+ .debug_frame   0x000000000000099c       0x54 build/obj/voltage_detector.c.o
+
+.debug_str      0x0000000000000000     0x2f36
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0xefe /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/../../../../avr/lib/avrxmega2/crtavr64dd28.o
+ .debug_str     0x0000000000000efe      0x77b build/obj/adc.c.o
+                                        0x7de (size before relaxing)
+ .debug_str     0x0000000000001679       0xe2 build/obj/calib.c.o
+                                        0x2f1 (size before relaxing)
+ .debug_str     0x000000000000175b      0x417 build/obj/current.c.o
+                                        0x792 (size before relaxing)
+ .debug_str     0x0000000000001b72       0x19 build/obj/error_handler.c.o
+                                        0x1fb (size before relaxing)
+ .debug_str     0x0000000000001b8b      0x760 build/obj/evsys.c.o
+                                        0x961 (size before relaxing)
+ .debug_str     0x00000000000022eb       0x26 build/obj/filter.c.o
+                                        0x247 (size before relaxing)
+ .debug_str     0x0000000000002311       0x80 build/obj/gpio.c.o
+                                        0x36d (size before relaxing)
+ .debug_str     0x0000000000002391      0x1a6 build/obj/i2c.c.o
+                                        0x3c6 (size before relaxing)
+ .debug_str     0x0000000000002537      0x268 build/obj/i2c_commands.c.o
+                                        0x560 (size before relaxing)
+ .debug_str     0x000000000000279f      0x354 build/obj/main.c.o
+                                        0x6bc (size before relaxing)
+ .debug_str     0x0000000000002af3      0x2f2 build/obj/relay.c.o
+ .debug_str     0x0000000000002af3       0x53 build/obj/storage.c.o
+                                        0x2a1 (size before relaxing)
+ .debug_str     0x0000000000002b46       0x47 build/obj/switches.c.o
+                                        0x2d3 (size before relaxing)
+ .debug_str     0x0000000000002b8d      0x195 build/obj/timer.c.o
+                                        0x443 (size before relaxing)
+ .debug_str     0x0000000000002d22      0x129 build/obj/uart.c.o
+                                        0x3b5 (size before relaxing)
+ .debug_str     0x0000000000002e4b       0x46 build/obj/uart_io.c.o
+                                        0x230 (size before relaxing)
+ .debug_str     0x0000000000002e91       0x25 build/obj/voltage_detector.c.o
+                                        0x3b6 (size before relaxing)
+ .debug_str     0x0000000000002eb6       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .debug_str     0x0000000000002f36       0x80 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+                0x0000000000000000      0x3ac
+ *(.debug_line_str)
+ .debug_line_str
+                0x0000000000000000       0xe9 build/obj/adc.c.o
+                                        0x123 (size before relaxing)
+ .debug_line_str
+                0x00000000000000e9       0x25 build/obj/calib.c.o
+                                         0xe6 (size before relaxing)
+ .debug_line_str
+                0x000000000000010e       0x3c build/obj/current.c.o
+                                        0x166 (size before relaxing)
+ .debug_line_str
+                0x000000000000014a       0x14 build/obj/error_handler.c.o
+                                         0xed (size before relaxing)
+ .debug_line_str
+                0x000000000000015e        0xc build/obj/evsys.c.o
+                                        0x123 (size before relaxing)
+ .debug_line_str
+                0x000000000000016a        0xd build/obj/filter.c.o
+                                         0xd9 (size before relaxing)
+ .debug_line_str
+                0x0000000000000177       0x25 build/obj/gpio.c.o
+                                        0x144 (size before relaxing)
+ .debug_line_str
+                0x000000000000019c       0x10 build/obj/i2c.c.o
+                                        0x12b (size before relaxing)
+ .debug_line_str
+                0x00000000000001ac       0x34 build/obj/i2c_commands.c.o
+                                        0x123 (size before relaxing)
+ .debug_line_str
+                0x00000000000001e0       0x8e build/obj/main.c.o
+                                        0x207 (size before relaxing)
+ .debug_line_str
+                0x000000000000026e        0xc build/obj/relay.c.o
+                                        0x136 (size before relaxing)
+ .debug_line_str
+                0x000000000000027a       0x73 build/obj/storage.c.o
+                                        0x18a (size before relaxing)
+ .debug_line_str
+                0x00000000000002ed        0xf build/obj/switches.c.o
+                                         0xdd (size before relaxing)
+ .debug_line_str
+                0x00000000000002fc        0xc build/obj/timer.c.o
+                                        0x12b (size before relaxing)
+ .debug_line_str
+                0x0000000000000308        0xb build/obj/uart.c.o
+                                        0x127 (size before relaxing)
+ .debug_line_str
+                0x0000000000000313        0xe build/obj/uart_io.c.o
+                                         0xe2 (size before relaxing)
+ .debug_line_str
+                0x0000000000000321       0x17 build/obj/voltage_detector.c.o
+                                        0x14c (size before relaxing)
+ .debug_line_str
+                0x0000000000000338       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodhi4.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_udivmodsi4.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_exit.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_tablejump2.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_copy_data.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_clear_bss.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_prologue.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_epilogue.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_adddi3_s8.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2.o)
+ .debug_line_str
+                0x00000000000003ac       0x74 /home/alejandro/Documents/GLSI/nRF52/sdk/gcc-avr-12.2.0/bin/../lib/gcc/avr/13.0.0/avrxmega2/libgcc.a(_cmpdi2_s8.o)
+
+.debug_loclists
+                0x0000000000000000     0x1562
+ *(.debug_loclists)
+ .debug_loclists
+                0x0000000000000000       0x43 build/obj/adc.c.o
+ .debug_loclists
+                0x0000000000000043      0x10e build/obj/calib.c.o
+ .debug_loclists
+                0x0000000000000151      0x425 build/obj/current.c.o
+ .debug_loclists
+                0x0000000000000576       0x73 build/obj/error_handler.c.o
+ .debug_loclists
+                0x00000000000005e9      0x2ff build/obj/filter.c.o
+ .debug_loclists
+                0x00000000000008e8      0x464 build/obj/gpio.c.o
+ .debug_loclists
+                0x0000000000000d4c       0xc6 build/obj/i2c.c.o
+ .debug_loclists
+                0x0000000000000e12      0x297 build/obj/i2c_commands.c.o
+ .debug_loclists
+                0x00000000000010a9      0x1c2 build/obj/main.c.o
+ .debug_loclists
+                0x000000000000126b       0x6c build/obj/relay.c.o
+ .debug_loclists
+                0x00000000000012d7       0x68 build/obj/storage.c.o
+ .debug_loclists
+                0x000000000000133f      0x152 build/obj/switches.c.o
+ .debug_loclists
+                0x0000000000001491       0x86 build/obj/uart.c.o
+ .debug_loclists
+                0x0000000000001517       0x4b build/obj/uart_io.c.o
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+                0x0000000000000000      0x3ad
+ *(.debug_rnglists)
+ .debug_rnglists
+                0x0000000000000000       0x20 build/obj/adc.c.o
+ .debug_rnglists
+                0x0000000000000020       0x35 build/obj/calib.c.o
+ .debug_rnglists
+                0x0000000000000055      0x104 build/obj/current.c.o
+ .debug_rnglists
+                0x0000000000000159       0x13 build/obj/error_handler.c.o
+ .debug_rnglists
+                0x000000000000016c       0x19 build/obj/evsys.c.o
+ .debug_rnglists
+                0x0000000000000185       0x29 build/obj/filter.c.o
+ .debug_rnglists
+                0x00000000000001ae       0x39 build/obj/gpio.c.o
+ .debug_rnglists
+                0x00000000000001e7       0x40 build/obj/i2c.c.o
+ .debug_rnglists
+                0x0000000000000227       0x34 build/obj/i2c_commands.c.o
+ .debug_rnglists
+                0x000000000000025b       0x14 build/obj/main.c.o
+ .debug_rnglists
+                0x000000000000026f       0x25 build/obj/relay.c.o
+ .debug_rnglists
+                0x0000000000000294       0x1f build/obj/storage.c.o
+ .debug_rnglists
+                0x00000000000002b3       0x65 build/obj/switches.c.o
+ .debug_rnglists
+                0x0000000000000318       0x43 build/obj/timer.c.o
+ .debug_rnglists
+                0x000000000000035b       0x1a build/obj/uart.c.o
+ .debug_rnglists
+                0x0000000000000375       0x19 build/obj/uart_io.c.o
+ .debug_rnglists
+                0x000000000000038e       0x1f build/obj/voltage_detector.c.o
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+OUTPUT(build/fw-om.out elf32-avr)
+LOAD linker stubs
